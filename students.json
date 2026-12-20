@@ -1,0 +1,87 @@
+{
+    "summary": {
+        "CSE": {
+            "mean": 72.6,
+            "min": 35.0,
+            "max": 90.0,
+            "count": 5
+        },
+        "IT": {
+            "mean": 76.0,
+            "min": 45.0,
+            "max": 95.0,
+            "count": 4
+        },
+        "ECE": {
+            "mean": 71.33,
+            "min": 55.0,
+            "max": 81.0,
+            "count": 3
+        }
+    },
+    "filtered_students": [
+        {
+            "ID": 101,
+            "Name": "Amit",
+            "Branch": "CSE",
+            "Score": 85.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 102,
+            "Name": "Priya",
+            "Branch": "IT",
+            "Score": 92.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 103,
+            "Name": "Rahul",
+            "Branch": "CSE",
+            "Score": 65.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 104,
+            "Name": "Neha",
+            "Branch": "ECE",
+            "Score": 78.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 106,
+            "Name": "Anjali",
+            "Branch": "CSE",
+            "Score": 88.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 108,
+            "Name": "Sneha",
+            "Branch": "IT",
+            "Score": 95.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 110,
+            "Name": "Pooja",
+            "Branch": "ECE",
+            "Score": 81.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 111,
+            "Name": "Arjun",
+            "Branch": "IT",
+            "Score": 72.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 112,
+            "Name": "Meena",
+            "Branch": "CSE",
+            "Score": 90.0,
+            "Status": "Pass"
+        }
+    ]
+}
